@@ -1,0 +1,7 @@
+# Extra dependencies on top of: uv sync --frozen --extra server
+# Reinstall after any `uv sync`, which removes packages outside the lockfile:
+#   uv pip install -r assistant/requirements.txt
+youtube-transcript-api>=1.2.5
+pypdf>=5
+edge-tts>=7
+pillow>=11
